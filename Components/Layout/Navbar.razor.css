@@ -65,3 +65,14 @@ nav a::before {
     content: "~/";
     color: var(--accent);
 }
+@media (max-width: 700px) {
+    header {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding-block: 16px;
+    }
+
+    .logo {
+        font-size: 16px;
+    }
+}
