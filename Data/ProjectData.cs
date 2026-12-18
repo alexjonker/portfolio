@@ -8,7 +8,7 @@ public static class ProjectData
     [
         new(true,
             "nowa-dash",
-            "A Raspberry Pi dashboard made using Arch Linux ARM, Labwc and Quickshell.",
+            "A Raspberry Pi dashboard made using Alpine Linux, Rust and Slint.",
             ["Linux", "Raspberry Pi"],
             [new ProjectLink("GitHub", "https://github.com/nowa-dash/nowa")]),
 
